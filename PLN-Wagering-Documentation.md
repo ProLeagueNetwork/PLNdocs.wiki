@@ -144,7 +144,9 @@ Market ID "003":
 Market ID "001":
 - Description: Outright Winner
   - Format: "Moneyline FirstName LastName (FirstName LastName v FirstName LastName)"
+  - Regex Pattern: ```^Moneyline\s+(?P<subject>(The\s+)?\w+(\s+\w+)*?)\s+\((?P<player1>(The\s+)?\w+(\s+\w+)*?)\s+v\s+(?P<player2>(The\s+)?\w+(\s+\w+)*?)\)$```
 
+ 
 Market ID "002":
 - Description: KO/TKO
   - Format: "KO/TKO {Yes/No} ({FirstName LastName} v {FirstName LastName})"
