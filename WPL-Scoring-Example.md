@@ -36,6 +36,24 @@
 >   "RoundId": "46d537f1-3963-44dc-8f2c-e96dfdd6b26e"
 > }
 
+> {
+>   "EventId": "4e395a84-0667-44ff-aedc-1af16a4eb0c0",
+>   "EventName": "Round 2 Putt Tour",
+>   "StartTime": "2024-07-29T18:17:38",
+>   "EndTime": null,
+>   "team_ids": null,
+>   "Duration": null,
+>   "Temperature": null,
+>   "WeatherCondition": null,
+>   "Outdoors": null,
+>   "EventDescription": "round 2 of putt tour inagural (testing)",
+>   "EventDate": "2024-07-29",
+>   "EventStatus": "NotStarted",
+>   "RefereeId": "b385cf34-ebf1-4ac9-a948-a8205202e58a",
+>   "VenueId": "3195ecf6-e8b8-49bc-9a58-b0a79ab0a476",
+>   "RoundId": "ff84d88c-a743-4b93-83a7-868944b328ff"
+> }
+
 4. Create scoring document:
 
 
