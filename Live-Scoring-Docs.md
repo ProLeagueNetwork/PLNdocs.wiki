@@ -65,6 +65,7 @@ Example Response:
     "total_rounds": 1
   }
 ]
+```
 
 ### GET /api/liveScores/<tournament_id>
 Retrieves the score for a specific tournament.
