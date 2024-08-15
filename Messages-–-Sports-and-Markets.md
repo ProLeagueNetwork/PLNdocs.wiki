@@ -2,7 +2,7 @@
 
 ## Mini Golf
 
-### Source name: PLN_PuttTour
+### Source name: PLN - PuttTour
 
 ### Market Types and Descriptions
 
@@ -29,7 +29,7 @@
 
 ## Slapfight Championship (SFC)
 
-### Source Name: PLN_SlapFIGHTChampionship
+### Source Name: PLN - SlapFIGHTChampionship
 
 ### Market Types and Descriptions
 
