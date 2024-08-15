@@ -1,8 +1,5 @@
 # Market Names Documentation
 
-##Sources
-
-
 ## Mini Golf
 
 ### Source name: PLN_PuttTour
