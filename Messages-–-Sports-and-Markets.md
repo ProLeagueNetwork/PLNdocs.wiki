@@ -39,7 +39,7 @@
 1. **MoneyLine**
    - **Market Name**: "MoneyLine"
    - Description: Betting on which fighter will win the match outright.
-   - Selections: Player Name
+   - Selections: Player/Team Name
 
 2. **Fight to end in knockout (KO/TKO)**
    - **Market Name**: "Fight to end in knockout (KO/TKO)"
