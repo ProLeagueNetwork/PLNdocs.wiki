@@ -93,7 +93,10 @@ Please refer to the swagger generated JSON file [here](https://plnapi-prod.azure
 ## Minigolf Types
 
 Market ID "001":
-- Description: Outright Winner
+Market Type: "Outright Winner"
+
+For lines in this market:
+- Line.description:
   - Format: "FirstName LastName Outright Winner"
 
 Market ID "002":
