@@ -94,15 +94,14 @@ Please refer to the swagger generated JSON file [here](https://plnapi-prod.azure
 
 Market ID "001":
 
-Market Type: "Outright Winner"
-
-For lines in this market:
-- Line.description:
-  - Format: "FirstName LastName Outright Winner"
+- Market Type: "Outright Winner"
+   - For lines in this market:
+      - Line.description Format: "FirstName LastName Outright Winner"
 
 Market ID "002":
-- Description: H2H Moneyline
-  - Format: "Moneyline FirstName LastName (FirstName LastName v FirstName LastName)"
+- Market Type: "H2H Moneyline"
+  - For lines in this market:
+      - Line.description: "Moneyline FirstName LastName (FirstName LastName v FirstName LastName)"
 
 Market ID "003":
 - Description: Over/Under (Hole in one, par, bogey, etc.)
